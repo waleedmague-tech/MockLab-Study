@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+*.log
+# Course files, question banks and reports live in %USERPROFILE%\.mocklab
+*.pdf
+*.pptx
+*.sqlite
